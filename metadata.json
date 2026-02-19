@@ -1,0 +1,5 @@
+{
+  "name": "NexusCart - Premium E-commerce",
+  "description": "A high-performance, full-featured e-commerce platform inspired by industry leaders, featuring dynamic product discovery, smart search, and a seamless checkout experience.",
+  "requestFramePermissions": ["geolocation"]
+}
